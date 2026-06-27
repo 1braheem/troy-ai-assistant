@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Troy cat logo">
+  <rect width="512" height="512" rx="96" fill="#4fc3a1"/>
+  <path
+    d="M114 234 154 76l96 91h12l96-91 40 158v82c0 93-61 146-142 146s-142-53-142-146v-82Z"
+    fill="none"
+    stroke="#07100d"
+    stroke-width="36"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M196 280h1M316 280h1"
+    fill="none"
+    stroke="#07100d"
+    stroke-width="42"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M232 335h48l-24 30-24-30Z"
+    fill="#07100d"
+    stroke="#07100d"
+    stroke-width="12"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M214 386c31 27 84 27 115 0M132 334H46M142 380H60M380 334h86M370 380h82"
+    fill="none"
+    stroke="#07100d"
+    stroke-width="28"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

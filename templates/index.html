@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Troy Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css', v=static_version) }}" />
+  </head>
+  <body>
+    <main class="voice-shell">
+      <section class="assistant-stage" aria-label="Troy voice assistant">
+        <div class="brand-row">
+          <div class="brand-mark" aria-hidden="true">
+            <svg class="cat-icon" viewBox="0 0 64 64">
+              <path d="M13 29 18 9l13 12h2L46 9l5 20v11c0 12-8 19-19 19S13 52 13 40V29Z"></path>
+              <path d="M23 35h.01M41 35h.01"></path>
+              <path d="M29 42h6l-3 4-3-4Z"></path>
+              <path d="M25 48c3 3 11 3 14 0"></path>
+              <path d="M17 42H5M18 48H7M47 42h12M46 48h11"></path>
+            </svg>
+          </div>
+          <div>
+            <h1>Troy</h1>
+          </div>
+        </div>
+
+        <button class="voice-orb" id="voiceToggle" type="button" aria-label="Start voice mode" title="Start voice mode">
+          <span class="orb-ring"></span>
+          <svg class="cat-icon orb-cat" viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M13 29 18 9l13 12h2L46 9l5 20v11c0 12-8 19-19 19S13 52 13 40V29Z"></path>
+            <path d="M23 35h.01M41 35h.01"></path>
+            <path d="M29 42h6l-3 4-3-4Z"></path>
+            <path d="M25 48c3 3 11 3 14 0"></path>
+            <path d="M17 42H5M18 48H7M47 42h12M46 48h11"></path>
+          </svg>
+          <svg class="mic-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z"></path>
+            <path d="M19 11a7 7 0 0 1-14 0"></path>
+            <path d="M12 18v3"></path>
+            <path d="M8 21h8"></path>
+          </svg>
+        </button>
+
+        <div class="assistant-status">
+          <p id="voiceState">Tap Troy to start listening.</p>
+          <span id="lastHeard">Say things like “open Instagram”, “close YouTube”, or ask a question.</span>
+        </div>
+
+        <div class="stage-actions">
+          <button class="icon-button" id="stopSpeech" type="button" title="Stop speaking" aria-label="Stop speaking">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <rect x="7" y="7" width="10" height="10" rx="1"></rect>
+            </svg>
+          </button>
+          <button class="text-button" id="testVoice" type="button">Test voice</button>
+          <button class="text-button" data-command="Open YouTube" type="button">Open YouTube</button>
+          <button class="text-button" data-command="Open Instagram" type="button">Open Instagram</button>
+        </div>
+      </section>
+
+      <section class="transcript-panel" aria-label="Troy transcript">
+        <div class="panel-header">
+          <p class="eyebrow">Recent activity</p>
+          <span>Troy keeps the last commands here.</span>
+        </div>
+
+        <div class="chat-log" id="chatLog" aria-live="polite">
+          <article class="message assistant">
+            <span class="avatar" aria-hidden="true">
+              <svg class="cat-icon" viewBox="0 0 64 64">
+                <path d="M13 29 18 9l13 12h2L46 9l5 20v11c0 12-8 19-19 19S13 52 13 40V29Z"></path>
+                <path d="M23 35h.01M41 35h.01"></path>
+                <path d="M29 42h6l-3 4-3-4Z"></path>
+                <path d="M25 48c3 3 11 3 14 0"></path>
+                <path d="M17 42H5M18 48H7M47 42h12M46 48h11"></path>
+              </svg>
+            </span>
+            <div>
+              <p>Hello, I am Troy. Tap the center button and speak.</p>
+            </div>
+          </article>
+        </div>
+
+        <form class="composer" id="chatForm">
+          <input
+            id="messageInput"
+            placeholder="Type only if voice is unavailable..."
+            autocomplete="off"
+          />
+          <button type="submit" id="sendButton">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='app.js', v=static_version) }}"></script>
+  </body>
+</html>
